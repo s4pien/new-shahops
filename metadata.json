@@ -1,0 +1,5 @@
+{
+  "name": "CNG Dispenser Management Suite",
+  "description": "A comprehensive web application to streamline the management of technicians and CNG dispensers, featuring distinct portals for Managers and Technicians.",
+  "requestFramePermissions": []
+}
